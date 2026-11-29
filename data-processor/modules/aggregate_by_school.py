@@ -9,7 +9,7 @@ Python port of aggregate_by_school.ts (Deno). Output shape is unchanged:
 import csv
 import json
 import logging
-from collections import defaultdict
+from collections import Counter, defaultdict
 from typing import TypedDict
 
 logger = logging.getLogger(__name__)
@@ -46,6 +46,16 @@ TENURE_LABELS = {
 
 def transform_is_tt(is_tt: str) -> str:
     return TENURE_LABELS.get(is_tt.lower(), "")
+
+
+VALID_IS_TT = {"TRUE", "FALSE", "unknown"}
+
+
+def check_is_tt(rows: list[dict[str, str]]) -> None:
+    """Warn about is_tt values other than TRUE/FALSE/unknown (e.g. 'True' or 'manual')."""
+    bad = Counter(row["is_tt"] for row in rows if row["is_tt"] not in VALID_IS_TT)
+    if bad:
+        logger.warning("unexpected is_tt values in main_data: %s", dict(bad))
 
 
 def read_rows(path: str) -> list[dict[str, str]]:

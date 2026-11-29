@@ -119,9 +119,14 @@ class WikiaHandler():
     def get_page_data(self, page_name):
         html = self.get_html_for_page(page_name)
         self.current_year = self.get_year_from_page_name(page_name)
-        # Check if this year uses h2/h3/h4 format (h2=TT/Non-TT, h3=fields, h4=jobs)
-        years_with_h2h3h4 = self.scraping_config.get('years_with_h2h3h4_format', [])
-        self.uses_h2h3h4_format = int(self.current_year) in years_with_h2h3h4
+        # Newer pages put TT/non-TT, fields and jobs on different heading levels (see layout_tags below)
+        # Layouts by year: (tt/non-tt tag, field tag, job tag). None = the original h2/h3 layout.
+        year = int(self.current_year)
+        self.layout_tags = None
+        if year in self.scraping_config.get('years_with_h2h3h4_format', []):
+            self.layout_tags = ('h2', 'h3', 'h4')
+        elif year in self.scraping_config.get('years_with_h1h2h4_format', []):
+            self.layout_tags = ('h1', 'h2', 'h4')
         if self.page_is_segmented_by_tt_status(html):
             data = self.process_page_segmented_by_tt_status(html)
         else:
@@ -133,12 +138,13 @@ class WikiaHandler():
         return soup.find(id='TENURE_TRACK_JOBS') is not None
 
     def process_page_segmented_by_tt_status(self, html):
-        # For h2/h3/h4 format (2024+): h2=TT/Non-TT, h3=fields, h4=jobs
-        # For old h2 format: h2=both TT/Non-TT headers AND fields, h3=jobs
-        if self.uses_h2h3h4_format:
+        # 2024-25: h2=TT/Non-TT, h3=fields, h4=jobs. 2026: h1=TT/Non-TT, h2=fields, h4=jobs.
+        # Old format: h2=both TT/Non-TT headers AND fields, h3=jobs
+        if self.layout_tags:
+            main_tag, field_tag, job_tag = self.layout_tags
             jobs = []
-            for main_section in utils.get_sections_for_tag(html, 'h2'):
-                section_title_list = utils.get_selection_from_content(main_section, 'h2 .mw-headline')
+            for main_section in utils.get_sections_for_tag(html, main_tag):
+                section_title_list = utils.get_selection_from_content(main_section, f'{main_tag} .mw-headline')
                 if not section_title_list:
                     continue
                 section_title = section_title_list[0].text
@@ -148,7 +154,7 @@ class WikiaHandler():
                     is_tt = False
                 else:
                     continue  # e.g. "Demographics", "Word on the Street"
-                jobs.extend(self.get_jobs_from_h3_fields(main_section, is_tt))
+                jobs.extend(self.get_jobs_from_fields(main_section, is_tt, field_tag, job_tag))
             return jobs
         else:
             # Original logic for h2 format (h2=TT/Non-TT headers AND fields, h3=jobs)
@@ -211,25 +217,25 @@ class WikiaHandler():
                 jobs.append(job)
         return jobs
 
-    def get_jobs_from_h3_fields(self, html, is_tt):
-        """2024+ format: within a TT/non-TT h2 section, h3 = field and h4 = job.
+    def get_jobs_from_fields(self, html, is_tt, field_tag, job_tag):
+        """Within a TT/non-TT section, <field_tag> headings are fields and <job_tag> headings are jobs.
 
-        Wiki editors sometimes post a job as an h3 by mistake. If an h3 title is not a
-        known field, treat it as a job belonging to the most recent real field.
+        Wiki editors sometimes post a job at the field level by mistake. If a field-level
+        title is not a known field, treat it as a job belonging to the most recent real field.
         """
         jobs = []
         last_field = None
-        for field_section in utils.get_sections_for_tag(html, 'h3'):
-            title_list = utils.get_selection_from_content(field_section, 'h3 .mw-headline')
+        for field_section in utils.get_sections_for_tag(html, field_tag):
+            title_list = utils.get_selection_from_content(field_section, f'{field_tag} .mw-headline')
             if not title_list or self.section_is_excluded(title_list[0].text):
                 continue
             title = self.clean_text(title_list[0].text)
             if title in self.fields_dict:
                 last_field = title
-                jobs.extend(self.get_jobs_from_field_section(field_section, is_tt, 'h3', 'h4'))
+                jobs.extend(self.get_jobs_from_field_section(field_section, is_tt, field_tag, job_tag))
             elif last_field is not None:
-                print(f'WARNING: h3 {title!r} is not a known field; treating it as a job under {last_field!r}')
-                job = self._make_job(field_section, 'h3', last_field, is_tt)
+                print(f'WARNING: {field_tag} {title!r} is not a known field; treating it as a job under {last_field!r}')
+                job = self._make_job(field_section, field_tag, last_field, is_tt)
                 if job is not None:
                     jobs.append(job)
             else:
