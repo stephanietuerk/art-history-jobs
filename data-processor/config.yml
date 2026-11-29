@@ -33,9 +33,12 @@ WIKIA:
     - 2023
     - 2024
     - 2025
+    - 2026
   years_with_h2h3h4_format:
     - 2024
     - 2025
+  years_with_h1h2h4_format:
+    - 2026
   end_marker: 'Retrieved from "https://academicjobs.wikia.org/wiki/'
   headline_separator: ' - '
   excluded_sections:
@@ -52,6 +55,7 @@ WIKIA:
 TEXT_PARSING:
   fields_dictionary: 'dicts/fields_dictionary.csv'
   canonical_fields: 'dicts/canonical_fields.csv'
+  institution_aliases: 'dicts/institution_aliases.csv'
   strip:
     - '\n'
     - '[edit | edit source]'
