@@ -3,6 +3,7 @@ from os.path import exists
 
 import pandas as pd
 from modules.config import Config
+from modules.enrich_new_jobs import enrich, load_aliases
 
 
 class PostScrapingHandler(): 
@@ -42,11 +43,11 @@ class PostScrapingHandler():
                 newly_scraped_jobs.append(job)
         if len(newly_scraped_jobs) > 0:
             self.write_new_jobs(newly_scraped_jobs)
-        if diff_with_processed_jobs:
+        if not newly_scraped_jobs:
+            print('No new jobs found')
+        elif diff_with_processed_jobs:
             print('appending newly scraped jobs to processed jobs file')
             self.append_to_processed_jobs(newly_scraped_jobs)
-        else:
-            print('No new jobs found')
         
     def get_scraped_jobs(self):
         with open(self.scraped_file, mode='r', encoding='utf-8-sig') as infile:
@@ -71,8 +72,18 @@ class PostScrapingHandler():
             return list(csv.DictReader(infile))
 
     def write_new_jobs(self, data):
-        path = self.newly_retrieved_file
-        self.write_file(path, data)
+        """Write new jobs in main_data.csv's column order, with proposed institution, country and id
+        (see enrich_new_jobs.py) and a trailing `review` column to drop when you merge."""
+        main_jobs = self.get_main_jobs()
+        aliases = load_aliases(self.parsing_config['institution_aliases'])
+        columns = list(main_jobs[0].keys()) + ['review']
+        rows = [{col: job.get(col, '') for col in columns} for job in enrich(data, main_jobs, aliases)]
+        for row in rows:
+            # main_data.csv writes TRUE/FALSE; the scraper's Python bools come out as True/False.
+            # 'manual' (undecided) is left as is so it stands out.
+            if row['is_tt'] in ('True', 'False'):
+                row['is_tt'] = row['is_tt'].upper()
+        self.write_file(self.newly_retrieved_file, rows)
 
     def write_processed_jobs(self, data):
         path = self.processed_file

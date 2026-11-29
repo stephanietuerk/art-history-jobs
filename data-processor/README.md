@@ -10,11 +10,12 @@ requirement: [uv](https://docs.astral.sh/uv/) (`brew install uv`); it installs P
 
 1. ensure that you are in the `data-processor` directory
 2. if you are scraping jobs from a new year of data, add that year in the appropriate location in `config.yml`. You may also need to edit the `make_page_names` method in `wikia_handler.py` if the wikia url does not have two four digit years in it.
+   - Check which heading layout the new page uses and list the year under `years_with_h2h3h4_format` (TT/non-TT = h2, fields = h3, jobs = h4) or `years_with_h1h2h4_format` (h1, h2, h4). Years in neither list use the original layout (h2 fields, h3 jobs). If the scrape returns no rows for the new year, the layout is the likely cause; add a layout in `get_page_data` if it is a new one.
 3. Scrape data from Wiki with `uv run python main.py`
    - This will create or update `data/out/jobs_all_years.csv` with the results of the scrape.
 4. Get newly added jobs with `uv run python process_scrape.py`
    - This will diff `data/out/jobs_all_years.csv` with an existing, processed file of jobs.
-   - Jobs not in the existing processed file will be written to `data/out/newly_retrieved_jobs.csv`
+   - Jobs not in the existing processed file will be written to `data/out/newly_retrieved_jobs.csv`, using `main_data.csv`'s column order. `institution`, `country` and `id` are proposed by `modules/enrich_new_jobs.py` (institution only when the headline exactly matches a name already in `main_data.csv` or in `dicts/institution_aliases.csv`; otherwise blank, with a note in the trailing `review` column, which you drop when merging). Add an alias there for abbreviations like `NYU`. `emergent_field` and `field_tags` are blank.
    - At the end of the script, `jobs_all_years.csv` will be duplicated as `data/processed/processed_scraped_jobs.csv`.
    - If there are no new jobs, no file will be written and a message will appear that no new jobs were found.
    - When `newly_retrieved_jobs.csv` does not exist, this will serve as a log of unedited/uncorrected jobs which have validated entries in `main_data.csv`.
