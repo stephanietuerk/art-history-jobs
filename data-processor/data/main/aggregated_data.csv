@@ -26219,7 +26219,7 @@ year,field,is_tt,rank,count
 2025,all,all,"associate_prof, lecturer",0.0
 2025,all,all,"assistant_prof, lecturer",0.0
 2025,all,all,"associate_prof, assistant_prof",0.0
-2026,all,all,all,65.67
+2026,all,all,all,66.0
 2026,African / African Diaspora Art,all,all,4.33
 2026,African / African Diaspora Art,unknown,all,0.0
 2026,African / African Diaspora Art,unknown,unknown,0.0
@@ -27416,7 +27416,7 @@ year,field,is_tt,rank,count
 2026,North American Art,all,"associate_prof, lecturer",0.0
 2026,North American Art,all,"assistant_prof, lecturer",0.0
 2026,North American Art,all,"associate_prof, assistant_prof",0.0
-2026,Visual Studies / Visual Culture,all,all,0.0
+2026,Visual Studies / Visual Culture,all,all,0.33
 2026,Visual Studies / Visual Culture,unknown,all,0.0
 2026,Visual Studies / Visual Culture,unknown,unknown,0.0
 2026,Visual Studies / Visual Culture,unknown,assistant_prof,0.0
@@ -27463,7 +27463,7 @@ year,field,is_tt,rank,count
 2026,Visual Studies / Visual Culture,TRUE,"associate_prof, lecturer",0.0
 2026,Visual Studies / Visual Culture,TRUE,"assistant_prof, lecturer",0.0
 2026,Visual Studies / Visual Culture,TRUE,"associate_prof, assistant_prof",0.0
-2026,Visual Studies / Visual Culture,FALSE,all,0.0
+2026,Visual Studies / Visual Culture,FALSE,all,0.33
 2026,Visual Studies / Visual Culture,FALSE,unknown,0.0
 2026,Visual Studies / Visual Culture,FALSE,assistant_prof,0.0
 2026,Visual Studies / Visual Culture,FALSE,"assistant_prof, associate_prof",0.0
@@ -27479,7 +27479,7 @@ year,field,is_tt,rank,count
 2026,Visual Studies / Visual Culture,FALSE,"lecturer, assistant_prof, associate_prof",0.0
 2026,Visual Studies / Visual Culture,FALSE,"lecturer, assistant_prof",0.0
 2026,Visual Studies / Visual Culture,FALSE,"full_prof, open_rank",0.0
-2026,Visual Studies / Visual Culture,FALSE,"postdoc, assistant_prof",0.0
+2026,Visual Studies / Visual Culture,FALSE,"postdoc, assistant_prof",0.33
 2026,Visual Studies / Visual Culture,FALSE,"full_prof, associate_prof, open_rank, assistant_prof",0.0
 2026,Visual Studies / Visual Culture,FALSE,"full_prof, assistant_prof, open_rank",0.0
 2026,Visual Studies / Visual Culture,FALSE,"assistant_prof, contract",0.0
@@ -27501,7 +27501,7 @@ year,field,is_tt,rank,count
 2026,Visual Studies / Visual Culture,all,"lecturer, assistant_prof, associate_prof",0.0
 2026,Visual Studies / Visual Culture,all,"lecturer, assistant_prof",0.0
 2026,Visual Studies / Visual Culture,all,"full_prof, open_rank",0.0
-2026,Visual Studies / Visual Culture,all,"postdoc, assistant_prof",0.0
+2026,Visual Studies / Visual Culture,all,"postdoc, assistant_prof",0.33
 2026,Visual Studies / Visual Culture,all,"full_prof, associate_prof, open_rank, assistant_prof",0.0
 2026,Visual Studies / Visual Culture,all,"full_prof, assistant_prof, open_rank",0.0
 2026,Visual Studies / Visual Culture,all,"assistant_prof, contract",0.0
@@ -27922,7 +27922,7 @@ year,field,is_tt,rank,count
 2026,all,TRUE,"associate_prof, lecturer",1.0
 2026,all,TRUE,"assistant_prof, lecturer",1.0
 2026,all,TRUE,"associate_prof, assistant_prof",1.0
-2026,all,FALSE,all,10.67
+2026,all,FALSE,all,11.0
 2026,all,FALSE,unknown,0.0
 2026,all,FALSE,assistant_prof,2.0
 2026,all,FALSE,"assistant_prof, associate_prof",0.0
@@ -27938,7 +27938,7 @@ year,field,is_tt,rank,count
 2026,all,FALSE,"lecturer, assistant_prof, associate_prof",0.0
 2026,all,FALSE,"lecturer, assistant_prof",0.0
 2026,all,FALSE,"full_prof, open_rank",0.0
-2026,all,FALSE,"postdoc, assistant_prof",0.67
+2026,all,FALSE,"postdoc, assistant_prof",1.0
 2026,all,FALSE,"full_prof, associate_prof, open_rank, assistant_prof",0.0
 2026,all,FALSE,"full_prof, assistant_prof, open_rank",0.0
 2026,all,FALSE,"assistant_prof, contract",1.0
@@ -27960,7 +27960,7 @@ year,field,is_tt,rank,count
 2026,all,all,"lecturer, assistant_prof, associate_prof",0.0
 2026,all,all,"lecturer, assistant_prof",0.0
 2026,all,all,"full_prof, open_rank",2.0
-2026,all,all,"postdoc, assistant_prof",1.67
+2026,all,all,"postdoc, assistant_prof",2.0
 2026,all,all,"full_prof, associate_prof, open_rank, assistant_prof",1.0
 2026,all,all,"full_prof, assistant_prof, open_rank",1.0
 2026,all,all,"assistant_prof, contract",1.0
