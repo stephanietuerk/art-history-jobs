@@ -1748,9 +1748,9 @@ year,field,is_tt,rank,count
 2011,all,all,"assistant_prof, lecturer",0.0
 2011,all,all,"associate_prof, assistant_prof",0.0
 2012,all,all,all,147.0
-2012,African / African Diaspora Art,all,all,3.67
-2012,African / African Diaspora Art,unknown,all,0.67
-2012,African / African Diaspora Art,unknown,unknown,0.67
+2012,African / African Diaspora Art,all,all,3.33
+2012,African / African Diaspora Art,unknown,all,0.33
+2012,African / African Diaspora Art,unknown,unknown,0.33
 2012,African / African Diaspora Art,unknown,assistant_prof,0.0
 2012,African / African Diaspora Art,unknown,"assistant_prof, associate_prof",0.0
 2012,African / African Diaspora Art,unknown,open_rank,0.0
@@ -1818,7 +1818,7 @@ year,field,is_tt,rank,count
 2012,African / African Diaspora Art,FALSE,"associate_prof, lecturer",0.0
 2012,African / African Diaspora Art,FALSE,"assistant_prof, lecturer",0.0
 2012,African / African Diaspora Art,FALSE,"associate_prof, assistant_prof",0.0
-2012,African / African Diaspora Art,all,unknown,0.67
+2012,African / African Diaspora Art,all,unknown,0.33
 2012,African / African Diaspora Art,all,assistant_prof,3.0
 2012,African / African Diaspora Art,all,"assistant_prof, associate_prof",0.0
 2012,African / African Diaspora Art,all,open_rank,0.0
@@ -2852,9 +2852,9 @@ year,field,is_tt,rank,count
 2012,Modern / Contemporary Art,all,"associate_prof, lecturer",0.0
 2012,Modern / Contemporary Art,all,"assistant_prof, lecturer",0.0
 2012,Modern / Contemporary Art,all,"associate_prof, assistant_prof",0.0
-2012,North American Art,all,all,6.5
-2012,North American Art,unknown,all,1.0
-2012,North American Art,unknown,unknown,0.0
+2012,North American Art,all,all,6.83
+2012,North American Art,unknown,all,1.33
+2012,North American Art,unknown,unknown,0.33
 2012,North American Art,unknown,assistant_prof,0.0
 2012,North American Art,unknown,"assistant_prof, associate_prof",0.0
 2012,North American Art,unknown,open_rank,1.0
@@ -2922,7 +2922,7 @@ year,field,is_tt,rank,count
 2012,North American Art,FALSE,"associate_prof, lecturer",0.0
 2012,North American Art,FALSE,"assistant_prof, lecturer",0.0
 2012,North American Art,FALSE,"associate_prof, assistant_prof",0.0
-2012,North American Art,all,unknown,0.0
+2012,North American Art,all,unknown,0.33
 2012,North American Art,all,assistant_prof,4.0
 2012,North American Art,all,"assistant_prof, associate_prof",0.0
 2012,North American Art,all,open_rank,2.0
@@ -19504,7 +19504,7 @@ year,field,is_tt,rank,count
 2022,Architecture,all,"associate_prof, lecturer",0.0
 2022,Architecture,all,"assistant_prof, lecturer",0.0
 2022,Architecture,all,"associate_prof, assistant_prof",0.0
-2022,Asian / Asian Diaspora Art,all,all,14.25
+2022,Asian / Asian Diaspora Art,all,all,14.0
 2022,Asian / Asian Diaspora Art,unknown,all,0.0
 2022,Asian / Asian Diaspora Art,unknown,unknown,0.0
 2022,Asian / Asian Diaspora Art,unknown,assistant_prof,0.0
@@ -19528,9 +19528,9 @@ year,field,is_tt,rank,count
 2022,Asian / Asian Diaspora Art,unknown,"associate_prof, lecturer",0.0
 2022,Asian / Asian Diaspora Art,unknown,"assistant_prof, lecturer",0.0
 2022,Asian / Asian Diaspora Art,unknown,"associate_prof, assistant_prof",0.0
-2022,Asian / Asian Diaspora Art,TRUE,all,10.92
+2022,Asian / Asian Diaspora Art,TRUE,all,10.67
 2022,Asian / Asian Diaspora Art,TRUE,unknown,0.0
-2022,Asian / Asian Diaspora Art,TRUE,assistant_prof,8.42
+2022,Asian / Asian Diaspora Art,TRUE,assistant_prof,8.17
 2022,Asian / Asian Diaspora Art,TRUE,"assistant_prof, associate_prof",1.0
 2022,Asian / Asian Diaspora Art,TRUE,open_rank,0.0
 2022,Asian / Asian Diaspora Art,TRUE,lecturer,0.5
@@ -19575,7 +19575,7 @@ year,field,is_tt,rank,count
 2022,Asian / Asian Diaspora Art,FALSE,"assistant_prof, lecturer",0.0
 2022,Asian / Asian Diaspora Art,FALSE,"associate_prof, assistant_prof",0.0
 2022,Asian / Asian Diaspora Art,all,unknown,0.0
-2022,Asian / Asian Diaspora Art,all,assistant_prof,8.42
+2022,Asian / Asian Diaspora Art,all,assistant_prof,8.17
 2022,Asian / Asian Diaspora Art,all,"assistant_prof, associate_prof",1.0
 2022,Asian / Asian Diaspora Art,all,open_rank,0.0
 2022,Asian / Asian Diaspora Art,all,lecturer,0.5
@@ -20516,7 +20516,7 @@ year,field,is_tt,rank,count
 2022,Visual Studies / Visual Culture,all,"associate_prof, lecturer",0.0
 2022,Visual Studies / Visual Culture,all,"assistant_prof, lecturer",0.0
 2022,Visual Studies / Visual Culture,all,"associate_prof, assistant_prof",0.0
-2022,Middle Eastern / Islamic Art,all,all,4.5
+2022,Middle Eastern / Islamic Art,all,all,4.75
 2022,Middle Eastern / Islamic Art,unknown,all,0.0
 2022,Middle Eastern / Islamic Art,unknown,unknown,0.0
 2022,Middle Eastern / Islamic Art,unknown,assistant_prof,0.0
@@ -20540,9 +20540,9 @@ year,field,is_tt,rank,count
 2022,Middle Eastern / Islamic Art,unknown,"associate_prof, lecturer",0.0
 2022,Middle Eastern / Islamic Art,unknown,"assistant_prof, lecturer",0.0
 2022,Middle Eastern / Islamic Art,unknown,"associate_prof, assistant_prof",0.0
-2022,Middle Eastern / Islamic Art,TRUE,all,3.5
+2022,Middle Eastern / Islamic Art,TRUE,all,3.75
 2022,Middle Eastern / Islamic Art,TRUE,unknown,0.0
-2022,Middle Eastern / Islamic Art,TRUE,assistant_prof,1.0
+2022,Middle Eastern / Islamic Art,TRUE,assistant_prof,1.25
 2022,Middle Eastern / Islamic Art,TRUE,"assistant_prof, associate_prof",1.0
 2022,Middle Eastern / Islamic Art,TRUE,open_rank,1.0
 2022,Middle Eastern / Islamic Art,TRUE,lecturer,0.5
@@ -20587,7 +20587,7 @@ year,field,is_tt,rank,count
 2022,Middle Eastern / Islamic Art,FALSE,"assistant_prof, lecturer",0.0
 2022,Middle Eastern / Islamic Art,FALSE,"associate_prof, assistant_prof",0.0
 2022,Middle Eastern / Islamic Art,all,unknown,0.0
-2022,Middle Eastern / Islamic Art,all,assistant_prof,1.0
+2022,Middle Eastern / Islamic Art,all,assistant_prof,1.25
 2022,Middle Eastern / Islamic Art,all,"assistant_prof, associate_prof",1.0
 2022,Middle Eastern / Islamic Art,all,open_rank,1.0
 2022,Middle Eastern / Islamic Art,all,lecturer,0.5
@@ -27140,7 +27140,7 @@ year,field,is_tt,rank,count
 2026,Global / Non-Western Art,all,"associate_prof, lecturer",0.0
 2026,Global / Non-Western Art,all,"assistant_prof, lecturer",0.0
 2026,Global / Non-Western Art,all,"associate_prof, assistant_prof",0.0
-2026,Latin American Art,all,all,1.5
+2026,Latin American Art,all,all,1.83
 2026,Latin American Art,unknown,all,0.0
 2026,Latin American Art,unknown,unknown,0.0
 2026,Latin American Art,unknown,assistant_prof,0.0
@@ -27164,9 +27164,9 @@ year,field,is_tt,rank,count
 2026,Latin American Art,unknown,"associate_prof, lecturer",0.0
 2026,Latin American Art,unknown,"assistant_prof, lecturer",0.0
 2026,Latin American Art,unknown,"associate_prof, assistant_prof",0.0
-2026,Latin American Art,TRUE,all,1.5
+2026,Latin American Art,TRUE,all,1.83
 2026,Latin American Art,TRUE,unknown,0.0
-2026,Latin American Art,TRUE,assistant_prof,1.5
+2026,Latin American Art,TRUE,assistant_prof,1.83
 2026,Latin American Art,TRUE,"assistant_prof, associate_prof",0.0
 2026,Latin American Art,TRUE,open_rank,0.0
 2026,Latin American Art,TRUE,lecturer,0.0
@@ -27211,7 +27211,7 @@ year,field,is_tt,rank,count
 2026,Latin American Art,FALSE,"assistant_prof, lecturer",0.0
 2026,Latin American Art,FALSE,"associate_prof, assistant_prof",0.0
 2026,Latin American Art,all,unknown,0.0
-2026,Latin American Art,all,assistant_prof,1.5
+2026,Latin American Art,all,assistant_prof,1.83
 2026,Latin American Art,all,"assistant_prof, associate_prof",0.0
 2026,Latin American Art,all,open_rank,0.0
 2026,Latin American Art,all,lecturer,0.0
@@ -27232,7 +27232,7 @@ year,field,is_tt,rank,count
 2026,Latin American Art,all,"associate_prof, lecturer",0.0
 2026,Latin American Art,all,"assistant_prof, lecturer",0.0
 2026,Latin American Art,all,"associate_prof, assistant_prof",0.0
-2026,Modern / Contemporary Art,all,all,8.0
+2026,Modern / Contemporary Art,all,all,7.33
 2026,Modern / Contemporary Art,unknown,all,0.0
 2026,Modern / Contemporary Art,unknown,unknown,0.0
 2026,Modern / Contemporary Art,unknown,assistant_prof,0.0
@@ -27256,9 +27256,9 @@ year,field,is_tt,rank,count
 2026,Modern / Contemporary Art,unknown,"associate_prof, lecturer",0.0
 2026,Modern / Contemporary Art,unknown,"assistant_prof, lecturer",0.0
 2026,Modern / Contemporary Art,unknown,"associate_prof, assistant_prof",0.0
-2026,Modern / Contemporary Art,TRUE,all,7.0
+2026,Modern / Contemporary Art,TRUE,all,6.33
 2026,Modern / Contemporary Art,TRUE,unknown,0.0
-2026,Modern / Contemporary Art,TRUE,assistant_prof,3.5
+2026,Modern / Contemporary Art,TRUE,assistant_prof,2.83
 2026,Modern / Contemporary Art,TRUE,"assistant_prof, associate_prof",1.0
 2026,Modern / Contemporary Art,TRUE,open_rank,1.5
 2026,Modern / Contemporary Art,TRUE,lecturer,0.0
@@ -27303,7 +27303,7 @@ year,field,is_tt,rank,count
 2026,Modern / Contemporary Art,FALSE,"assistant_prof, lecturer",0.0
 2026,Modern / Contemporary Art,FALSE,"associate_prof, assistant_prof",0.0
 2026,Modern / Contemporary Art,all,unknown,0.0
-2026,Modern / Contemporary Art,all,assistant_prof,4.5
+2026,Modern / Contemporary Art,all,assistant_prof,3.83
 2026,Modern / Contemporary Art,all,"assistant_prof, associate_prof",1.0
 2026,Modern / Contemporary Art,all,open_rank,1.5
 2026,Modern / Contemporary Art,all,lecturer,0.0
@@ -27324,7 +27324,7 @@ year,field,is_tt,rank,count
 2026,Modern / Contemporary Art,all,"associate_prof, lecturer",0.0
 2026,Modern / Contemporary Art,all,"assistant_prof, lecturer",0.0
 2026,Modern / Contemporary Art,all,"associate_prof, assistant_prof",1.0
-2026,North American Art,all,all,2.0
+2026,North American Art,all,all,2.33
 2026,North American Art,unknown,all,0.0
 2026,North American Art,unknown,unknown,0.0
 2026,North American Art,unknown,assistant_prof,0.0
@@ -27348,9 +27348,9 @@ year,field,is_tt,rank,count
 2026,North American Art,unknown,"associate_prof, lecturer",0.0
 2026,North American Art,unknown,"assistant_prof, lecturer",0.0
 2026,North American Art,unknown,"associate_prof, assistant_prof",0.0
-2026,North American Art,TRUE,all,2.0
+2026,North American Art,TRUE,all,2.33
 2026,North American Art,TRUE,unknown,0.0
-2026,North American Art,TRUE,assistant_prof,1.0
+2026,North American Art,TRUE,assistant_prof,1.33
 2026,North American Art,TRUE,"assistant_prof, associate_prof",0.0
 2026,North American Art,TRUE,open_rank,1.0
 2026,North American Art,TRUE,lecturer,0.0
@@ -27395,7 +27395,7 @@ year,field,is_tt,rank,count
 2026,North American Art,FALSE,"assistant_prof, lecturer",0.0
 2026,North American Art,FALSE,"associate_prof, assistant_prof",0.0
 2026,North American Art,all,unknown,0.0
-2026,North American Art,all,assistant_prof,1.0
+2026,North American Art,all,assistant_prof,1.33
 2026,North American Art,all,"assistant_prof, associate_prof",0.0
 2026,North American Art,all,open_rank,1.0
 2026,North American Art,all,lecturer,0.0
