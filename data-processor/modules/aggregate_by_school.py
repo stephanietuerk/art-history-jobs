@@ -58,6 +58,35 @@ def check_is_tt(rows: list[dict[str, str]]) -> None:
         logger.warning("unexpected is_tt values in main_data: %s", dict(bad))
 
 
+def check_job_rows_match(rows: list[dict[str, str]]) -> None:
+    """Warn when the rows of one job (same year and id, cross-listed in several
+    fields) disagree on rank or is_tt. Such rows are usually a data-entry slip,
+    and a row whose rank is only 'postdoc' is dropped while its siblings are
+    kept, which loses part of the job from the totals."""
+    rows_by_job: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
+    for row in rows:
+        rows_by_job[(row["year"], row["id"])].append(row)
+
+    for (year, job_id), job_rows in rows_by_job.items():
+        for column in ("rank", "is_tt"):
+            values = list(dict.fromkeys(r[column] for r in job_rows))
+            if len(values) == 1:
+                continue
+            by_field = "; ".join(f"{r['field']}: {r[column]}" for r in job_rows)
+            partly_dropped = column == "rank" and "postdoc" in values
+            logger.warning(
+                "id %s (%s, %s) has rows with different %s values (%s)%s",
+                job_id,
+                job_rows[0]["institution"],
+                year,
+                column,
+                by_field,
+                " -- the postdoc-only rows will be dropped from the totals"
+                if partly_dropped
+                else "",
+            )
+
+
 def read_rows(path: str) -> list[dict[str, str]]:
     # utf-8-sig strips the byte-order mark Excel puts at the start of the file
     with open(path, encoding="utf-8-sig", newline="") as infile:

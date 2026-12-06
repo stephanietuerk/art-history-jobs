@@ -1,7 +1,7 @@
 import csv
 
 import pandas as pd
-from modules.aggregate_by_school import aggregate_by_school, check_is_tt, read_rows, write_json
+from modules.aggregate_by_school import aggregate_by_school, check_is_tt, check_job_rows_match, read_rows, write_json
 from modules.config import Config
 
 
@@ -21,6 +21,7 @@ class AggregationHandler():
         aggregated = []
         main_jobs = self.get_main_jobs()
         check_is_tt(main_jobs)
+        check_job_rows_match(main_jobs)
         main = pd.DataFrame(main_jobs)
         main = main[headers]
         main['count'] = main['count'].astype(float)
