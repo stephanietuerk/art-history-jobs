@@ -23,13 +23,18 @@ jobs:
       run:
         working-directory: data-processor
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10
 
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # Only the script's own output goes to warnings.txt, so each line is a
+      # data warning
       - name: Regenerate aggregates
         run: |
-          uv run python aggregate_results.py 2> warnings.txt
+          uv run --quiet --no-sync python aggregate_results.py 2> warnings.txt
           while IFS= read -r line; do
             echo "::warning title=main_data.csv::$line"
           done < warnings.txt
