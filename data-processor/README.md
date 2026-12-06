@@ -31,6 +31,15 @@ requirement: [uv](https://docs.astral.sh/uv/) (`brew install uv`); it installs P
 
 1. ensure that you are in the `data-processor` directory
 2. `uv run python aggregate_results.py`
+   - Warnings point to rows to check in `main_data.csv`, such as rows of one job that disagree on rank or `is_tt`
+3. Commit `main_data.csv` together with the regenerated `aggregated_data.csv` and `main_data_by_school.json`. The "Check aggregates" GitHub Action fails a PR whose aggregates don't match `main_data.csv`.
+
+### To copy the aggregated data to the site (`home` repo):
+
+1. ensure that you are in the `data-processor` directory
+2. `./sync_to_home.sh` (or `./sync_to_home.sh path/to/home` if `home` isn't next to this repo)
+   - Copies `aggregated_data.csv`, and `main_data_by_school.json` as `jobsByCountry.json`, into `home/src/assets/artHistoryJobs/` and formats the JSON with the site's Prettier
+3. Commit and open a PR in `home`
 
 ### To get a list of fields in the scrape with years in which they appear:
 

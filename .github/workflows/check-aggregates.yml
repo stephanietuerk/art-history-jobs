@@ -1,0 +1,42 @@
+name: Check aggregates
+
+# Fails when the committed aggregate files don't match what aggregate_results.py
+# produces from main_data.csv, e.g. after main_data.csv was edited without
+# re-running the aggregation. Data consistency warnings are shown as annotations
+# but don't fail the check.
+
+on:
+  pull_request:
+    paths:
+      - 'data-processor/**'
+      - '.github/workflows/check-aggregates.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data-processor/**'
+      - '.github/workflows/check-aggregates.yml'
+
+jobs:
+  check-aggregates:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: data-processor
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Regenerate aggregates
+        run: |
+          uv run python aggregate_results.py 2> warnings.txt
+          while IFS= read -r line; do
+            echo "::warning title=main_data.csv::$line"
+          done < warnings.txt
+
+      - name: Check committed aggregates are up to date
+        run: |
+          if ! git diff --exit-code --stat -- data/main/; then
+            echo "::error::Aggregates are out of date. Run 'uv run python aggregate_results.py' in data-processor and commit the results."
+            exit 1
+          fi
