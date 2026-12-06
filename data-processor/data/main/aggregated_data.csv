@@ -4442,8 +4442,8 @@ year,field,is_tt,rank,count
 2013,Latin American Art,unknown,"associate_prof, assistant_prof",0.0
 2013,Latin American Art,TRUE,all,4.5
 2013,Latin American Art,TRUE,unknown,0.0
-2013,Latin American Art,TRUE,assistant_prof,2.0
-2013,Latin American Art,TRUE,"assistant_prof, associate_prof",0.5
+2013,Latin American Art,TRUE,assistant_prof,2.5
+2013,Latin American Art,TRUE,"assistant_prof, associate_prof",0.0
 2013,Latin American Art,TRUE,open_rank,1.0
 2013,Latin American Art,TRUE,lecturer,0.0
 2013,Latin American Art,TRUE,vap,0.0
@@ -4487,8 +4487,8 @@ year,field,is_tt,rank,count
 2013,Latin American Art,FALSE,"assistant_prof, lecturer",0.0
 2013,Latin American Art,FALSE,"associate_prof, assistant_prof",0.0
 2013,Latin American Art,all,unknown,0.0
-2013,Latin American Art,all,assistant_prof,2.0
-2013,Latin American Art,all,"assistant_prof, associate_prof",0.5
+2013,Latin American Art,all,assistant_prof,2.5
+2013,Latin American Art,all,"assistant_prof, associate_prof",0.0
 2013,Latin American Art,all,open_rank,2.0
 2013,Latin American Art,all,lecturer,0.0
 2013,Latin American Art,all,vap,0.0
@@ -5177,8 +5177,8 @@ year,field,is_tt,rank,count
 2013,all,unknown,"associate_prof, assistant_prof",0.0
 2013,all,TRUE,all,118.0
 2013,all,TRUE,unknown,0.0
-2013,all,TRUE,assistant_prof,95.5
-2013,all,TRUE,"assistant_prof, associate_prof",11.5
+2013,all,TRUE,assistant_prof,96.0
+2013,all,TRUE,"assistant_prof, associate_prof",11.0
 2013,all,TRUE,open_rank,6.0
 2013,all,TRUE,lecturer,0.0
 2013,all,TRUE,vap,0.0
@@ -5222,8 +5222,8 @@ year,field,is_tt,rank,count
 2013,all,FALSE,"assistant_prof, lecturer",0.0
 2013,all,FALSE,"associate_prof, assistant_prof",0.0
 2013,all,all,unknown,1.0
-2013,all,all,assistant_prof,96.5
-2013,all,all,"assistant_prof, associate_prof",13.5
+2013,all,all,assistant_prof,97.0
+2013,all,all,"assistant_prof, associate_prof",13.0
 2013,all,all,open_rank,8.0
 2013,all,all,lecturer,5.0
 2013,all,all,vap,6.0
@@ -6556,11 +6556,11 @@ year,field,is_tt,rank,count
 2014,Middle Eastern / Islamic Art,unknown,"associate_prof, lecturer",0.0
 2014,Middle Eastern / Islamic Art,unknown,"assistant_prof, lecturer",0.0
 2014,Middle Eastern / Islamic Art,unknown,"associate_prof, assistant_prof",0.0
-2014,Middle Eastern / Islamic Art,TRUE,all,2.0
+2014,Middle Eastern / Islamic Art,TRUE,all,2.5
 2014,Middle Eastern / Islamic Art,TRUE,unknown,0.0
 2014,Middle Eastern / Islamic Art,TRUE,assistant_prof,2.0
 2014,Middle Eastern / Islamic Art,TRUE,"assistant_prof, associate_prof",0.0
-2014,Middle Eastern / Islamic Art,TRUE,open_rank,0.0
+2014,Middle Eastern / Islamic Art,TRUE,open_rank,0.5
 2014,Middle Eastern / Islamic Art,TRUE,lecturer,0.0
 2014,Middle Eastern / Islamic Art,TRUE,vap,0.0
 2014,Middle Eastern / Islamic Art,TRUE,full_prof,0.0
@@ -6579,11 +6579,11 @@ year,field,is_tt,rank,count
 2014,Middle Eastern / Islamic Art,TRUE,"associate_prof, lecturer",0.0
 2014,Middle Eastern / Islamic Art,TRUE,"assistant_prof, lecturer",0.0
 2014,Middle Eastern / Islamic Art,TRUE,"associate_prof, assistant_prof",0.0
-2014,Middle Eastern / Islamic Art,FALSE,all,0.5
+2014,Middle Eastern / Islamic Art,FALSE,all,0.0
 2014,Middle Eastern / Islamic Art,FALSE,unknown,0.0
 2014,Middle Eastern / Islamic Art,FALSE,assistant_prof,0.0
 2014,Middle Eastern / Islamic Art,FALSE,"assistant_prof, associate_prof",0.0
-2014,Middle Eastern / Islamic Art,FALSE,open_rank,0.5
+2014,Middle Eastern / Islamic Art,FALSE,open_rank,0.0
 2014,Middle Eastern / Islamic Art,FALSE,lecturer,0.0
 2014,Middle Eastern / Islamic Art,FALSE,vap,0.0
 2014,Middle Eastern / Islamic Art,FALSE,full_prof,0.0
@@ -6923,11 +6923,11 @@ year,field,is_tt,rank,count
 2014,all,unknown,"associate_prof, lecturer",0.0
 2014,all,unknown,"assistant_prof, lecturer",0.0
 2014,all,unknown,"associate_prof, assistant_prof",0.0
-2014,all,TRUE,all,89.5
+2014,all,TRUE,all,90.0
 2014,all,TRUE,unknown,1.0
 2014,all,TRUE,assistant_prof,77.0
 2014,all,TRUE,"assistant_prof, associate_prof",6.0
-2014,all,TRUE,open_rank,3.5
+2014,all,TRUE,open_rank,4.0
 2014,all,TRUE,lecturer,0.0
 2014,all,TRUE,vap,0.0
 2014,all,TRUE,full_prof,0.0
@@ -6946,11 +6946,11 @@ year,field,is_tt,rank,count
 2014,all,TRUE,"associate_prof, lecturer",0.0
 2014,all,TRUE,"assistant_prof, lecturer",0.0
 2014,all,TRUE,"associate_prof, assistant_prof",0.0
-2014,all,FALSE,all,30.5
+2014,all,FALSE,all,30.0
 2014,all,FALSE,unknown,1.0
 2014,all,FALSE,assistant_prof,1.0
 2014,all,FALSE,"assistant_prof, associate_prof",0.0
-2014,all,FALSE,open_rank,1.5
+2014,all,FALSE,open_rank,1.0
 2014,all,FALSE,lecturer,8.0
 2014,all,FALSE,vap,19.0
 2014,all,FALSE,full_prof,0.0
@@ -17901,12 +17901,12 @@ year,field,is_tt,rank,count
 2021,Byzantine / Medieval Art,FALSE,"assistant_prof, associate_prof",0.0
 2021,Byzantine / Medieval Art,FALSE,open_rank,0.0
 2021,Byzantine / Medieval Art,FALSE,lecturer,0.0
-2021,Byzantine / Medieval Art,FALSE,vap,0.33
+2021,Byzantine / Medieval Art,FALSE,vap,0.0
 2021,Byzantine / Medieval Art,FALSE,full_prof,0.0
 2021,Byzantine / Medieval Art,FALSE,"associate_prof, full_prof",0.0
 2021,Byzantine / Medieval Art,FALSE,associate_prof,0.0
 2021,Byzantine / Medieval Art,FALSE,chair,0.0
-2021,Byzantine / Medieval Art,FALSE,"vap, lecturer",0.0
+2021,Byzantine / Medieval Art,FALSE,"vap, lecturer",0.33
 2021,Byzantine / Medieval Art,FALSE,"vap, assistant_prof",0.0
 2021,Byzantine / Medieval Art,FALSE,"lecturer, assistant_prof, associate_prof",0.0
 2021,Byzantine / Medieval Art,FALSE,"lecturer, assistant_prof",0.0
@@ -17923,12 +17923,12 @@ year,field,is_tt,rank,count
 2021,Byzantine / Medieval Art,all,"assistant_prof, associate_prof",2.0
 2021,Byzantine / Medieval Art,all,open_rank,0.0
 2021,Byzantine / Medieval Art,all,lecturer,0.0
-2021,Byzantine / Medieval Art,all,vap,0.33
+2021,Byzantine / Medieval Art,all,vap,0.0
 2021,Byzantine / Medieval Art,all,full_prof,0.0
 2021,Byzantine / Medieval Art,all,"associate_prof, full_prof",0.0
 2021,Byzantine / Medieval Art,all,associate_prof,0.0
 2021,Byzantine / Medieval Art,all,chair,0.0
-2021,Byzantine / Medieval Art,all,"vap, lecturer",0.0
+2021,Byzantine / Medieval Art,all,"vap, lecturer",0.33
 2021,Byzantine / Medieval Art,all,"vap, assistant_prof",0.0
 2021,Byzantine / Medieval Art,all,"lecturer, assistant_prof, associate_prof",0.0
 2021,Byzantine / Medieval Art,all,"lecturer, assistant_prof",0.0
@@ -19188,12 +19188,12 @@ year,field,is_tt,rank,count
 2021,all,FALSE,"assistant_prof, associate_prof",0.0
 2021,all,FALSE,open_rank,0.0
 2021,all,FALSE,lecturer,4.0
-2021,all,FALSE,vap,6.33
+2021,all,FALSE,vap,6.0
 2021,all,FALSE,full_prof,0.0
 2021,all,FALSE,"associate_prof, full_prof",0.0
 2021,all,FALSE,associate_prof,0.0
 2021,all,FALSE,chair,0.0
-2021,all,FALSE,"vap, lecturer",0.67
+2021,all,FALSE,"vap, lecturer",1.0
 2021,all,FALSE,"vap, assistant_prof",1.0
 2021,all,FALSE,"lecturer, assistant_prof, associate_prof",0.0
 2021,all,FALSE,"lecturer, assistant_prof",0.0
@@ -19210,12 +19210,12 @@ year,field,is_tt,rank,count
 2021,all,all,"assistant_prof, associate_prof",7.0
 2021,all,all,open_rank,6.0
 2021,all,all,lecturer,4.0
-2021,all,all,vap,6.33
+2021,all,all,vap,6.0
 2021,all,all,full_prof,1.0
 2021,all,all,"associate_prof, full_prof",1.0
 2021,all,all,associate_prof,3.0
 2021,all,all,chair,0.0
-2021,all,all,"vap, lecturer",0.67
+2021,all,all,"vap, lecturer",1.0
 2021,all,all,"vap, assistant_prof",1.0
 2021,all,all,"lecturer, assistant_prof, associate_prof",0.0
 2021,all,all,"lecturer, assistant_prof",0.0
